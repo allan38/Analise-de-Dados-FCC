@@ -245,10 +245,3 @@ Este projeto serve como:
 - O projeto foi estruturado de forma modular para facilitar manutenção e extensão
 - Todos os modelos treinados são persistidos para reutilização sem retreinamento
 
-## 👤 Autor
-
-Projeto desenvolvido para análise e classificação automática de questões de concursos públicos da banca FCC.
-
----
-
-**Licença**: Este projeto é destinado a fins educacionais e de pesquisa.
