@@ -1,0 +1,105 @@
+tema,enunciado
+Raciocínio Lógico,"Em uma escola, os estudantes podem escolher como atividade extraclasse aulas de pintura, cerâmica ou capoeira. Sessenta es-
+tudantes estão fazendo pelo menos uma atividade extraclasse. Há 34 estudantes fazendo pintura, 24 fazendo cerâmica e 30 fa-
+zendo capoeira. Há 20 estudantes que fazem pelo menos 2 atividades extraclasse. O número de estudantes que fazem três ati-
+vidades extraclasse é"
+Conhecimentos Específicos de TI,"Considere a lista de aplicações abaixo.
+I. Assistentes virtuais e ferramentas de chatboft.
+II. App de internet banking.
+III. Ferramenta RPA para automatizar um processo administrativo de back-office.
+IV. App para divulgação de campanha de e-mail marketing.
+V. Ferramenta para controle automatizado de carro autônomo.
+As aplicações que pertencem a categorias típicas de sistemas Low-code/No-Code são as que constam APENAS em"
+Conhecimentos Específicos de TI,"Considere duas ferramentas 1 e 2 que permitem a criação de workflows e criam, testam, publicam, fazem o release e implantam
+código automaticamente.
+— Similaridades entre as ferramentas 1 e 2 para a configuração de workflow: os arquivos são escritos em YAML e armazenados
+no repositório; workflows incluem um ou mais jobs; jobs incluem um ou mais passos ou comandos individuais; passos ou
+atividades podem ser reutilizados ou compartilhados com a comunidade.
+— Diferenças principais ao se fazer a migração da ferramenta 1 para a ferramenta 2: o paralelismo de teste automático da fer-
+ramenta 1 agrupa automaticamente os testes de acordo com as regras especificadas pelo usuário ou informações históricas
+de tempo e essa funcionalidade não está incorporada na ferramenta 2.
+— o fazer a migração de workflows: a ferramenta 1 define workflows no arquivo config. yml, que permite configurar mais de
+um workflow. A ferramenta 2 requer um arquivo de workflow para cada workflow e será necessário criar um novo arquivo de
+workflow para cada workflow configurado em config. yml.
+Pelas características apresentadas, as ferramentas 1 e 2 correspondem, correta e respectivamente, a"
+Conhecimentos Específicos de TI,"Os três princípios da Estrutura de Governança do COBIT 2019 são definidos como sendo uma estrutura que deve
+ser , permitindo que novos conteúdos possam ser incorporados e novos problemas possam ser abordados, sem perder
+a integridade e a consistência.
+estar , estruturas e regulamentos pertinentes.
+, com os componentes principais e seus relacionamentos identificados, de forma a maximizar a consistência e
+permitir a automação dos processos.
+As acunas I, II e III são, correta e respectivamente, preenchidas por"
+Conhecimentos Específicos de TI,"Considere o trecho de código PHP abaixo.
+<?php
+Sservername = ""localhost"";
+Sdatabase = ""dbname"";
+Susername = ""username"";
+Spassword = ""password"";
+Sconn = Es ($servername, Susername, Spassword, Sdatabase);
+if (!$conn) (
+die(""Conexão falhou. Erro: ""
+)
+echo ""Conexão bem-sucedida."";
+($conn);
+Para fazer a conexão com o banco de dados MySQL de forma bem-sucedida, em condições ideais, as lacunas I, II e III
+devem ser, correta e respectivamente, preenchidas com"
+Conhecimentos Específicos de TI,"Para evitar os efeitos indesejáveis de ataques SQL Injection em aplicações web, uma recomendação correta de programação
+segura é"
+Conhecimentos Específicos de TI,"Um Analista foi requisitado para corrigir uma aplicação construída com Vue.js e, para realizar este trabalho, estudou os
+princípios e as funcionalidades deste framework, em que consta, dentre outros, que:"
+Conhecimentos Específicos de TI,"No PostgreSQL deseja-se fazer uma cópia dos nomes das colunas (sem os dados) de uma tabela chamada cliente para
+backup cliente e, depois, inserir apenas os primeiros três registros (linhas) da tabela cliente na tabela backup cliente.
+Para realizar essa tarefa utilizam-se os comandos"
+Conhecimentos Específicos de TI,"Em um modelo de desenvolvimento em “V”, que é uma variação do processo de software em cascata, as fases de desenvol-
+vimento são:
+I. Modelagem de Requisitos.
+IT. Projeto da Arquitetura.
+III. Projeto dos componentes.
+IV. Geração de código.
+Correspondem, correta e respectivamente, a essas fases (I, II, III e IV) os testes"
+Conhecimentos Específicos de TI,"Quanto à metodologia Scrum, considere as definições a seguir:
+I. Time-boxed de um mês ou menos, durante o qual um “Pronto”, versão incremental potencialmente utilizável do produto, é
+criada.
+II. Responsável por garantir que o Scrum seja entendido e aplicado, para garantir que o Time Scrum adira à teoria, práticas
+e regras do Scrum.
+III. Responsável por maximizar o valor do produto e do trabalho do Time de Desenvolvimento.
+IV. Um conjunto de itens selecionados, juntamente com o plano para entregar o incremento do produto e atingir o objetivo.
+Previsão do Time de Desenvolvimento sobre qual funcionalidade estará no próximo incremento e sobre o trabalho neces-
+sário para entregar essa funcionalidade em um incremento “Pronto”.
+Os itens I, II, III e IV correspondem, correta e respectivamente, às definições de"
+Conhecimentos Específicos de TI,"Considere o seguinte:
+I. Técnica que consiste em inspecionar os dados trafegados em redes de computadores, por meio do uso de programas
+específicos.
+II. Técnica que consiste em alterar campos do cabeçalho de um e-mail, de forma a aparentar que ele foi enviado de uma
+determinada origem quando, na verdade, foi enviado de outra.
+III. Técnica que consiste em adivinhar, por tentativa e erro, um nome de usuário e senha e, assim, executar processos e
+acessar sites, computadores e serviços em nome e com os mesmos privilégios deste usuário.
+Aplicadas em segurança e monitoramento de ameaças em redes de computadores, essas técnicas (I, Il e III) são, correta
+e respectivamente, correspondentes a"
+Conhecimentos Específicos de TI,"Um Sistema Operacional − SO com suporte à multiprogramação é responsável por atividades como:
+I. Criar e apagar arquivos; criar e apagar diretórios para organizar arquivos; mapear arquivos para a memória secundária.
+II. Controlar que partes da memória estão em uso; decidir que processos e dados devem ser transferidos para dentro e fora
+da memória; alocar e desalocar espaço na memória.
+III. Gerenciar o espaço livre em disco; fazer a alocação de espaço de armazenamento; fazer o escalonamento de alocação
+do disco.
+Considerando que as atividades são realizadas pelos gerenciadores do SO, é correto afirmar que"
+Conhecimentos Específicos de TI,"Uma arquitetura muito comum em aplicações web é o Modelo Arquitetural 3 Camadas:
+I. Camada de Persistência.
+II. Camada de Lógica de Negócio.
+III. Camada de Apresentação.
+Neste modelo, a correta associação dos componentes com as camadas é"
+Conhecimentos Específicos de TI,"De acordo com o Decreto no 5.296, de 02/12/2004, para a indústria que produza componentes e equipamentos relacionados à
+tecnologia da informação acessível para pessoas portadoras de deficiência será"
+Conhecimentos Específicos de TI,"Um programador web foi contratado para desenvolver um site utilizando HTML, CSS, JSP e Servlets. Para tanto, deve usar um
+servidor escrito em Java, que não é contêiner EJB, mas é utilizado como servlet container, denominado"
+Conhecimentos Específicos de TI,"SOA é um conceito de arquitetura corporativa que promove a integração entre o negócio e a TI por meio de um conjunto de
+interfaces de serviços acoplados. Um dos componentes mais importantes em SOA provê uma camada de abstração que permite
+a integração entre os aplicativos, atuando como um intermediário entre a implementação de um serviço e a forma como ele é
+exposto, para que seja consumido. Este componente é conhecido como"
+Conhecimentos Específicos de TI,"Uma Forma Normal (FN) é uma regra que deve ser obedecida por uma tabela para ser considerada bem projetada. As
+descrições a seguir são de tabelas em Formas Normais.
+I. A tabela não contém dependências transitivas, ou seja, as colunas que não sejam chave primária não dependem
+funcionalmente de outras colunas ou combinação de colunas que não sejam chave primária.
+II. A tabela não contém dependências parciais, ou seja, cada coluna não chave depende da chave primária completa e não
+apenas de parte dela.
+Os itens I e II descrevem, respectivamente, regras referentes à"

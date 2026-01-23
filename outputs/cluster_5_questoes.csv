@@ -1,0 +1,89 @@
+tema,enunciado
+Conhecimentos Específicos de TI,"“Realizar o controle integrado de mudanças” tem por objetivo revisar e aprovar todas as solicitações de mudança, gerenciar as
+mu danças nas entregas, nos ativos de processos organizacionais, nos documentos de projeto e no plano de gerenciamento do
+projeto e, ainda, comunicar as decisões sobre os mesmos. Traz como principal benefício o fato de que as mudanças documenta-
+das no projeto sejam consideradas de forma integrada ao abordar o risco geral do projeto.
+“Re alizar o controle integrado de mudanças”"
+Conhecimentos Específicos de TI,"Observe a figura abaixo.
+Arquivo fonte de Arquivo fonte de
+programa em linguagem programa em linguagem
+de alto nível (C, Pascal etc.) de baixo nível (Assembly)
+Y ,
+Compilador I
+Arquivo em formato
+objeto
+Arquivo fonte
+do programa a
+III ser interpretado
+v Y
+Progr ama
+IV [desses eos e==="" interpretador
+Acerca dos aplicativos e arquivos envolvidos no processo de execução de programas:"
+Conhecimentos Específicos de TI,"Considere que o Git foi configurado com sucesso, em condições ideais, em ambiente Linux. Depois, o usuário, a partir de seu
+projeto, em sua máquina local, digitou o seguinte comando: >> git branch. O resultado apresentado foi o nome do primeiro
+branch criado automaticamente pelo Git:"
+Conhecimentos Específicos de TI,"Um Analista foi designado para contar Pontos de Função— PF de um sistema em sua organização. A política de contagem
+organizacional determina que se use o fator de ajuste após a contagem bruta — PFB, conforme proposição original de contagem
+de PF, que considera 14 características para determinar o nível de influência para o cálculo do ajuste. O resultado da contagem
+bruta é 256 e o somatório do nível de influência é 46.
+Considerando que a aplicação da fórmula pode variar a quantidade de PFB em mais ou em menos 35% após a aplicação da
+fórmula a quantidade de pontos de função resultante será"
+Conhecimentos Específicos de TI,"Ao pesquisar a Arquitetura Orientada a Serviços, um Analista observou que ela deve ter, como características-chave, para seu
+adequado funcionamento,"
+Conhecimentos Específicos de TI,"Para atender os requisitos de uma aplicação em sua organ ização, um Analista necessitou utilizar a tecnologia de loT. Ele
+pesquisou essa tecnologia e verificou, corretamente, que"
+Conhecimentos Específicos de TI,"Quanto às características referentes ao endereçamento IP, um Analista observou, corretamente, que"
+Noções de Direito Administrativo,"Determinado órgão público celebrou contrato de locação
+de imóvel para instalar sua repartição em Tartarugalzinho. Resolução no 006/2003 − TJAP
+O locador exigiu que o prazo de vigência fosse fixado em
+60 (sessenta) meses, na forma do que dispõe a legislação 27. A Secção Única e a Câmara Única fazem parte da organi-
+civil aplicável. O administrador, contudo, inicialmente não zação e funcionamento do Tribunal de Justiça do Amapá −
+acatou o pedido, recordando-se da norma contida na Lei
+TJAP e são presididas pelo
+no 8.666/93 que limita a duração dos contratos à vigência
+dos créditos orçamentários. A preocupação do administra-"
+Conhecimentos Específicos de TI,"O processo da ISO/IEC 12207:2008 que tem como objetivo estabelecer e manter a integridade de todos os produtos
+identificados de um projeto ou processo e torná-los disponíveis para as partes envolvidas é o processo de Gerenciamento da"
+Conhecimentos Específicos de TI,"Um analista judiciário do Tribunal de Justiça do Amapá precisa utilizar um diagrama que permite adaptar o metamodelo UML
+para diversas plataformas como Java EE ou .NET ou para diferentes domínios como aplicações em tempo real e modelagem de
+processos de negócio. Este diagrama precisa permitir a definição de estereótipos customizados e restrições. Dentre os
+diagramas da UML 2.5, o que melhor atende estas necessidades é o Diagrama de"
+Conhecimentos Específicos de TI,"No Tribunal de Justiça do Estado do Amapá, um software está passando por um teste no qual são verificadas as suas
+funcionalidades sem preocupação com os detalhes de implementação. Nesse processo de teste estão sendo realizadas a
+identificação das funcionalidades que o software deve realizar e a criação dos casos de testes capazes de checar se essas
+funcionalidades estão sendo realizadas adequadamente. Trata-se do teste"
+Conhecimentos Específicos de TI,"Um analista judiciário está participando de um debate sobre metodologias ágeis a serem utilizadas no Tribunal de Justiça do
+Amapá. Ele afirma corretamente que"
+Conhecimentos Específicos de TI,"Considere as afirmativas sobre Modelagem de Processos de Negócios.
+I. É um conjunto de atividades envolvidas na criação de representações de um processo de negócio que podem ser
+executadas tanto para o mapeamento dos processos atuais, como para o mapeamento de propostas de melhoria.
+II. Na notação BPMN os gateways representam algo que ocorre ou pode ocorrer durante o decorrer de um processo, afetam
+o fluxo do processo e usualmente têm uma causa ou um resultado. Os gateways são representados por triângulos.
+III. É importante obter respostas para as seguintes questões: “por que é requerido tal resultado do trabalho?”, “que tipo de
+efeito o resultado irá gerar no todo?” e “qual a qualidade que se imagina que seu resultado deve apresentar para ser útil
+ao processo?”. As respostas geradas permitirão uma modelagem mais completa, útil e consistente com a realidade.
+Está correto o que consta APENAS em"
+Conhecimentos Específicos de TI,"Considere o processo de negócio e o diagrama abaixo.
+É correto afirmar:"
+Conhecimentos Específicos de TI,"Considere os processos da ITIL v3, atualizada em 2011:
+I. Gerenciamento de Evento.
+II. Gerenciamento de Incidente.
+III. Gerenciamento de Segurança da Informação.
+IV. Gerenciamento de Continuidade de Serviço de TI.
+Os processos I e II são do estágio"
+Conhecimentos Específicos de TI,"Na ITIL v3, atualizada em 2011,
+I. a estratégia de serviço é utilizada como núcleo do ciclo de vida de serviço.
+II. cada parte do ciclo de vida de serviço exerce influência sobre as demais e conta com entradas e realimentações entre si.
+III. a matriz RACI define papéis e responsabilidades de cada indivíduo frente às atividades de um processo.
+IV. o gerente do processo é a pessoa que garante que todas as atividades definidas para o processo tenham responsáveis.
+V. o dono do processo é a pessoa responsável pela operacionalização do processo, garantindo o cumprimento de seus
+objetivos.
+Completam corretamente a frase da raiz da questão o que consta APENAS em"
+Conhecimentos Específicos de TI,"Segundo o Guia PMBoK 4a edição, o gerenciamento dos riscos do projeto inclui os processos de planejamento, identificação,
+análise, planejamento de respostas, monitoramento e controle de riscos. Uma ferramenta/técnica sugerida no processo de
+Monitorar e Controlar os Riscos é utilizar"
+Conhecimentos Específicos de TI,"Um analista judiciário do Tribunal de Justiça do Estado do Amapá está trabalhando em um dos processos do gerenciamento do
+tempo de um projeto (que segue o guia PMBoK 4a edição), que tem como uma das saídas o diagrama de rede do cronograma
+do projeto. Trata-se do processo de"
+Conhecimentos Específicos de TI,"Segundo o guia PMBoK 4a edição, os processos de gerenciamento de projetos são agrupados em cinco categorias conhecidas
+como grupos de processo de gerenciamento de projetos. Com relação a estes grupos de processos é correto afirmar:"

@@ -1,0 +1,106 @@
+tema,enunciado
+Língua Portuguesa,A construção de si “alterdirigida” (5º parágrafo) resulta no desejo de
+Língua Portuguesa,"Em que pese a suposta liberdade de escolha de cada usuário, há códigos implícitos e fórmulas bastante explícitas sobre como
+deveria ser essa autocriação.
+Mantendo as relações de sentido estabelecidas pelo contexto, o segmento sublinhado pode ser substituído por:"
+Língua Portuguesa,"No trecho “algo que se cinzela a todo momento para ser compartilhado, curtido, comentado e admirado” (5º parágrafo), o termo
+“cinzela” pode ser substituído, sem prejuízo do sentido, por:"
+Língua Portuguesa,Está correta a redação da seguinte frase:
+Língua Portuguesa,"Ao relembrar as aulas de violão, a cronista"
+Língua Portuguesa,"Professora de violão, o seu sonho secreto fora sempre o violino, entretanto.
+O termo sublinhado assinala, no contexto, uma"
+Língua Portuguesa,"Chegara até a pensar, não digo em concertos, mas num brilhante recital de caridade em que aparecesse de vestido comprido
+(teria então uns doze anos) e, num belo contralto, cantasse ao violão certo tango argentino da minha preferência.
+Consideradas as relações de sentido estabelecidas pelo contexto, substituindo “Chegara"" por “Cheguei”, os verbos sublinhados
+assumirão as seguintes formas:"
+Raciocínio Lógico,"Em uma chácara há 10 galinhas. Cinco delas botam um ovo por dia e as outras cinco botam 1 ovo a cada dois dias. O número
+de ovos que essas 10 galinhas botam juntas em 10 dias é"
+Raciocínio Lógico,"Cada quadradinho do tabuleiro 5 x 4 deve ser pintado com as cores Azul (A), Bege (B), Preto (P) e Verde (V), de modo que qua-
+dradinhos vizinhos tenham cores diferentes. Considera-se aqui que dois quadradinhos são vizinhos se tiverem pelo menos um
+vértice em comum. O tabuleiro já começou a ser pintado, como mostra a figura abaixo.
+A|B P|V
+X
+A cor com a qual deve ser pintado o quadradinho marcado com um X é:"
+Noções de Direito Constitucional,Com relação aos recursos minerais e às terras tradicionalmente ocupadas pelos índios:
+Noções de Direito Administrativo,"No que concerne à organização administrativa, tem-se que a denominada Administração Pública Indireta"
+Conhecimentos Específicos de TI,"Observe os dois trechos de código Python abaixo
+Código 1:
+class Tempo:
+def print tempo (tempo) :
+print ('$.2d:%.2d:%.2d'! % (tempo.hour, tempo.minute, tempo.second))
+Código 2:
+class Tempo:
+def print tempo (tempo) :
+print ('%.2d:%
+a
+.2d:%.2d! % (tempo.hour, tempo.minute, tempo. second) )
+Considere que foram executados estes comandos, antes de I e antes de II, em ambiente configurado em condições ideais:
+>>> tl = Tempo()
+>>> tl.hour = 11
+>>> tl.minute = 15
+HN o o
+>>> tl.second
+É correto afirmar:"
+Conhecimentos Específicos de TI,"Para implementar aplicações que possuem as características de Progressive Web Applications (PWAs) os desenvolvedores
+usam principalmente duas tecnologias disponíveis na maioria dos navegadores modernos. Uma delas é composta pelos service
+workers, utilizados para habilitar o processamento em segundo plano. A outra é utilizada para tornar o aplicativo web instalável,
+conhecida como"
+Conhecimentos Específicos de TI,"Com relação ao plano de backup, a Norma ABNT NBR IS0O//EC 27002:2013 recomenda"
+Conhecimentos Específicos de TI,"Considerando as características de uma arquitetura de objetos distribuídos,"
+Conhecimentos Específicos de TI,"Quanto à tecnologia de Blockchain pública, considere:
+I. As transações são colocadas em blocos conjuntos em uma cadeia reversível.
+II. Qualquer participante pode alterar uma transação depois de seu registro no livro-razão compartilhado.
+III. Todos os participantes da rede têm acesso ao livro-razão distribuído e ao seu registro imutável de transações.
+Está correto o que se afirma APENAS em"
+Língua Portuguesa,"A frase que se mantém correta após a inserção de uma ou Nesse novo contexto, modifica-se o perfil do poder pú-
+mais vírgulas, sem prejuízo do sentido original, está em: blico. O judiciário, segundo tais parâmetros, representa uma for-
+ça de emancipação. É a instituição pública encarregada, por ex-"
+Língua Portuguesa,"Tal doutrina se contrapunha a uma concepção orgânica...
+Está correto o que se afirma APENAS em:
+O verbo flexionado nos mesmos tempo e modo que o da
+frase acima encontra-se sublinhado em: (A) I e II."
+Língua Portuguesa,"Sem que nenhuma outra alteração seja feita na frase, o si-
+O verbo que possui, no contexto, o mesmo tipo de com-
+nal indicativo de crase deverá ser mantido caso se substi-
+plemento que o sublinhado acima está empregado em:
+tua o elemento sublinhado pelo que se encontra entre pa-
+rênteses em: (A) ...os preceitos da igualdade prevaleçam na realidade
+concreta."
+Noções de Direito Constitucional,"É livre a associação profissional ou sindical, observado o (C) I, apenas.
+seguinte:"
+Noções de Direito Administrativo,"Joaquim é diretor de uma empreiteira, tendo sido apurado
+em regular investigação que ele vinha gratificando servi-
+dores públicos para obtenção de informações privilegia- (C) embargos infringentes.
+das que viabilizavam o sucesso da empresa nas licita-
+ções das quais participava. Diante desse quadro, especifi- (D) apelação cível.
+c amente no que se refere à atuação de Joaquim,"
+Conhecimentos Específicos de TI,"Um típico ciclo de execução de instrução, em um computador com arquitetura Von Neumann, em primeiro lugar"
+Conhecimentos Específicos de TI,"Considere o algoritmo em pseudocódigo abaixo. O codigoascii é uma função que recebe um símbolo e devolve o número
+decimal ASCII deste símbolo.
+Tipo V= vetor [0..255] inteiro
+Var asc, i: inteiro
+ch: caracter
+vet: V
+Início
+Para (i0 até 255 passo 1) faça
+vet[i]  0
+fim_para
+Enquanto ( verdadeiro ) faça
+imprima(""Aperte uma tecla ou digite . para finalizar: "")
+leia (ch)
+se (ch = '.')
+então vá_para FIM_DO_LACO
+fim_se
+asc  codigoascii(ch)
+vet[asc]  vet[asc]+1
+fim_enquanto
+FIM_DO_LACO:
+Para (i0 até 255 passo 1) faça
+fim_para
+Fim
+Analisando a lógica do algoritmo acima, a instrução que completa corretamente a lacuna é:"
+Conhecimentos Específicos de TI,"O Portal Corporativo − PC, também chamado de EIP − Enterprise Information Portal, tem como objetivo primário promover
+eficiência e vantagens competitivas para a organização que o implementa. É INCORRETO afirmar:"
+Conhecimentos Específicos de TI,"No Struts 2, um interceptador Parameters é responsável por mapear parâmetros de requisição com propriedades action. Já que
+todos os parâmetros de requisição são Strings, e nem todas as propriedades action são do tipo String, conversões de tipo
+devem ser desenvolvidas em qualquer propriedade action que não seja String. O interceptador Parameters usa para isso"

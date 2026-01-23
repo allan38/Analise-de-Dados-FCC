@@ -1,0 +1,128 @@
+tema,enunciado
+Língua Portuguesa,"No texto, a autora"
+Inglês Instrumental,"Considere a ilustração abaixo.
+Ah...
+( Sigh ) w ith all
+Hi, Anne, how
+these classes,
+re y ou do in g? /'m b ecoming
+so boring.
+Wait! | meant I'm becoming
+so bor ed!
+Recine + Pierrel
+(Adapted from comicsenglish.com)
+No primeiro quadrinho, “(Sigh)” indica que a personagem Anne está"
+Noções de Direito Constitucional,"Considere as seguintes situações:
+I. Francisca deseja homologar uma decisão estrangeira no Brasil.
+II. O Presidente da República deseja propor ação direta de inconstitucionalidade para que determinada lei federal seja
+declarada inconstitucional.
+III. Carlos deseja impetrar habeas data contra ato de Ministro de Estado.
+IV. Filomena deseja impetrar mandado de segurança contra ato do Procurador-Geral da República.
+Considerando apenas as informações fornecidas, a competência para processar e julgar, originariamente, as situações acima
+referidas é, respectivamente, do"
+Noções de Direito Constitucional,"Aquele que comprovar insuficiência de recursos poderá obter a orientação jurídica e a defesa, em todos os graus, judicial e
+extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita,"
+Conhecimentos Específicos de TI,"Considere o bloco de código, abaixo, presente um uma aplicação Java, em condições ideais.
+String driver, url, usuario, senha, sql;
+Connection conecta;
+PreparedStatement st;
+driver = ""com.mysql.cj.jdbc.Driver"";
+url = ""jdbc:mysql://localhost:3306/bd"";
+usuario = ""root"";
+senha ""aB12c56DY"";
+sql = ""SELECT * FROM users WHERE usuario=? AND senha=?"";
+Class.forName (driver) ;
+conecta = DriverManager.get(uCrlo, unsnuaerico,t sienohan) ;
+st = conecta.prepareState(mseqnl)t;
+st.setString(1, txtUsuario.getTe(x))t;
+st.setString(2, pswSenha.getTe(x)t);
+Para executar o comando SQL SELECT na tabela users do banco de dados bd e armazenar o retorno em rs deve-se utilizar,
+na próxima linha do bloco de código, o comando"
+Conhecimentos Específicos de TI,"Em uma aplicação que utiliza Spring Boot e conecta a um ba nco de dados PostgreSQL, um Analista realizou as configurações
+abaixo.
+<dependency>
+<groupId>org.springframework .boot</groupId>
+<artifactId>spring-boot-starter-data-jpa</artifactId>
+</dependency>
+<dependency>
+<groupId>org.postgresql</groupld>
+<artifactId>postgresql</artifactId>
+</dependency>
+Tais configurações foram inseridas corretamente no arquivo"
+Conhecimentos Específicos de TI,"Considere a função abaixo criada em um banco de dados MySQL em condições ideais, que possui a tabela usuarios com os
+campos usuario, senha e cargo, todos do tipo varchar.
+CREATE DEFINER=""root""e""localhost” FUNCTION “Apoio” (ent VARCHAR (255)) RETURNS varchar (255) CHARSET
+utf8mb4
+DETERMINISTIC
+BEGIN
+DECLARE len INT;
+DECLARE i INT;
+SET len = CHAR LENGTH(ent);
+SET i =õoO;
+WHILE (i < len) DO
+IF (MID(ent,i,1) =""! "" OR i = 0) THEN
+IF (i < len) THEN
+SET ent = CONCAT(
+LEFT (ent,i),
+UPPER (MID(ent,i + 1,1)),
+RIGHT (ent,len - i - 1)
+END IF;
+END IF;
+SET i-=i+al;
+END WHILE;
+RETURN ent;
+END
+Esta função foi executada pelo comando abaixo.
+SELECT Apoio (cargo) from usuarios;
+Espera-se, como resultado, uma lista com os conteúdos do campo cargo"
+Conhecimentos Específicos de TI,"Uma tabela chamada cliente possui os campos abaixo.
+id - int (Primary Key)
+nome - varchar (70)
+cidade - varchar (40)
+estado - varchar (40)
+Em condições ideais, para exibir os dados de todos os clientes, cujo nome da cidade não seja igual ao nome do estado, utiliza-
+se a instrução SQL: SELECT * FROM cliente WHERE"
+Conhecimentos Específicos de TI,"Considere o texto abaixo, adaptado da Lei Geral de Proteção de Dados (LGPD).
+“Os agentes de tratamento de dados, em razão das infrações cometidas às normas previstas nesta Lei, ficam sujeitos às
+sanções administrativas aplicáveis pela autoridade nacional, dentre elas, multa simples sobre o faturamento da pessoa jurídica
+de direito privado, grupo ou conglomerado no Brasil no seu último exercício, excluídos os tributos, limitada, no total, a um
+determinado valor em reais por infração.” (grifos nossos).
+O percentual de multa simples e o valor em reais por infração, referidos no texto, são, correta e respectivamente, de até"
+Conhecimentos Específicos de TI,"Pesquisando sobre protocolos de comunicação de dados, um Analista necessitou informações a respeito de protocolo utilizado
+em serviços de mensageria como o Messenger, WhatsApp ou Telegram, por exemplo. Verificou que esse tipo de serviço utiliza
+um protocolo baseado em XML que satisfaz a definição de um padrão aberto. Foi desenvolvido originalmente para mensagens
+instantâneas e informação de presença, formalizado pelo IETF. Trata-se do protocolo"
+Língua Portuguesa,Depreende-se corretamente do texto que (B) utiliza-se.
+Língua Portuguesa,"De acordo com o texto, a noção de que a sociedade não é 14. A respeito da pontuação do texto, considere:
+“um fenômeno dado” deve-se, entre outras razões,
+I. Sem prejuízo da correção e do sentido, uma vírgula"
+Noções de Direito Constitucional,"A teor do art. 70 da Constituição Federal: Prestará contas
+gularmente editado e válido é dotado do atributo da
+I
+qualquer pessoa , que utilize, arrecade, guarde, geren- autoexecutoriedade, significa que
+II
+cie ou administre  ou pelos quais a União responda, ou (A) seu cumprimento é obrigatório, constituindo expressão
+que, em nome desta, assuma obrigações de natureza do poder de império da Administração, o que obsta
+questionamentos por parte dos administrados.
+pecuniária."
+Conhecimentos Específicos de TI,"A Lei no 953/2005 que dispõe sobre a Taxa Judiciária do Estado no Amapá, estabelece:
+Art. 7o - A alíquota da Taxa Judiciária será de 1,5% sobre o valor da causa, observado o disposto nos artigos 5o e 6o desta Lei.
+Parágrafo único − Fica assegurada a Taxa Judiciária mínima de R$ 25,00 e máxima de R$ 9.950,00.
+Considere que no Tribunal de Justiça do Amapá há um arquivo com uma lista que contém, em cada linha, o nome, CPF, valor
+da causa e taxa judiciária de milhares de pessoas. O analista judiciário do Tribunal deve propor uma solução para separar
+somente as pessoas que pagaram taxa mínima e as que pagaram taxa máxima. Uma vez que os dados do arquivo já tenham
+sido lidos e encontram-se em uma estrutura de dados do tipo tabela (vetor de estruturas), a solução proposta corretamente pelo
+analista, é percorrer a tabela e"
+Conhecimentos Específicos de TI,"Um programador está desenvolvendo uma aplicação Java para web utilizando o padrão MVC model 2. Nesta aplicação, ele criou
+Filters, Servlets, JavaBeans e JSP pages. Dos componentes criados, devem fazer parte do Model do MVC APENAS"
+Conhecimentos Específicos de TI,"O Scrum é um framework ágil para suportar o desenvolvimento e manutenção de produtos complexos. Nesta abordagem,"
+Conhecimentos Específicos de TI,"A lista de empresas certificadas CMMI do Brasil aponta 91 empresas, um número 25% menor do que em 2011, quando havia
+122 empresas brasileiras. De acordo com o nível de maturidade, há o seguinte cenário:
+País Nível 2 Nível 3 Nível 4 Nível 5 Total
+Brasil 39 42 2 8 91
+Nível de Maturidade das empresas certificadas CMMI no Brasil
+(https://sas.cmmiinstitute.com/pars/pars.aspx)
+As duas empresas com maturidade 4, estão no nível"
+Conhecimentos Específicos de TI,"Um programador precisa utilizar, em uma aplicação conectada a um banco de dados Oracle, uma instrução SQL para exibir
+apenas os nomes de funcionários da tabela func cujo campo nome se inicie pela letra P. A instrução correta que deve ser
+utilizada é"

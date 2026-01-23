@@ -1,0 +1,51 @@
+tema,enunciado
+Inglês Instrumental,"According to the text, Bring Your Own Device (BYOD) policies:"
+Inglês Instrumental,"Inthe fragment from the fourth paragraph ""Nonetheless, it's safe to assume that some level of user error is reduced by familiarity
+and comfort with BYOD devices"" the underlined expression can be replaced, without any change in the meaning of the sentence,
+by:"
+Conhecimentos Específicos de TI,"Para colocar a cor de fundo vermelha apenas dos campos (inputs) do tipo text de um formulário, utiliza-se a instrução CSS"
+Conhecimentos Específicos de TI,"Uma folha de estilo CSS externa é ideal quando se deseja aplicar estilos a muitas páginas, sendo possível mudar a aparência de
+um site inteiro alterando apenas um arquivo. Com relação às folhas de estilo externas, considere:
+I. <link rel=""stylesheet"" type=""text/css"" href=""estilo.css"">
+II. <style type=""text/css""> @import url(""estilo.css""); </style>
+III. <@import page=""text/css"" src=""estilo.css"">
+IV. <@include type=""text/css"" href=""estilo.css"">
+Considerando que o arquivo CSS está no mesmo diretório da página HTML, para fazer referência correta a um arquivo CSS
+externo no interior do cabeçalho da página HTML pode-se utilizar o que é apresentado APENAS em"
+Conhecimentos Específicos de TI,"Em uma página construída com HTML5 foi criado o seguinte formulário:
+<form method=""post"" action=""controle.jsp"">
+<p> <label> Nome <input type=""text"" name=""nome""> </label> </p>
+<p> <label> CPF <input type=""text"" name=""CPF""> </label> </p>
+<p> <input type=""submit"" value=""Enviar""> </p>
+</form>
+Considere que este formulário foi carregado em um navegador com suporte adequado a HTML5, que os campos foram
+preenchidos e que o botão “Enviar” foi clicado.
+Para que o formulário só seja submetido se o campo CPF possuir 11 números inteiros de 0 a 9 sem pontuação, é necessário
+colocar na tag input deste campo o atributo de validação"
+Conhecimentos Específicos de TI,"Uma desenvolvedora web precisa completar o código-fonte abaixo de forma que ao clicar no contêiner identificado como menu,
+o contêiner identificado como opt deslize para baixo (abrindo) e ao clicar novamente, o contêiner deslize para cima (fechando),
+repetindo estes efeitos a cada clique.
+<!DOCTYPE html>
+<html>
+<head>
+<script src=""http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"">
+</script>
+<script>
+$(document).ready(function() {
+$(""#menu"").click(function() {
+I
+
+});
+});
+</script>
+<style>
+#opt,#menu {padding:5px;text-align:center;background-color:#336699;}
+#opt{padding:40px;display:none;}
+</style>
+</head>
+<body>
+<div id=""menu"">Menu</div>
+<div id=""opt"">Aqui devem ficar as opções do menu</div>
+</body>
+</html>
+Para conseguir o efeito desejado, a lacuna I deve ser corretamente preenchida por"
